@@ -138,4 +138,7 @@ java -jar CMDRunner.jar  --tool Reporter --generate-png baidu_ThreadsStateOverTi
 cmd运行上面的命令，结果在lib\ext目录下可以看到生成了一个baidu_ThreadsStateOverTime.png图片：
 
 
+# usergroup discuss：https://www.cnblogs.com/fcc-123/p/10666052.html
+
+
 
