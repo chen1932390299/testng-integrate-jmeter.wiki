@@ -65,32 +65,32 @@ system.properties
 user.properties
 
 3.jmeter.properties文件进行报文输出内容开放第539-565行修改如下：
-``jmeter.save.saveservice.data_type=true``
-``jmeter.save.saveservice.label=true``
-``jmeter.save.saveservice.response_code=true``
-``# response_data is not currently supported for CSV output``
-``jmeter.save.saveservice.response_data=true``
-``# Save ResponseData for failed samples``
-``jmeter.save.saveservice.response_data.on_error=false``
-``jmeter.save.saveservice.response_message=true``
-``jmeter.save.saveservice.successful=true``
-``jmeter.save.saveservice.thread_name=true``
-``jmeter.save.saveservice.time=true``
-``jmeter.save.saveservice.subresults=true``
-``jmeter.save.saveservice.assertions=true``
-``jmeter.save.saveservice.latency=true``
-``jmeter.save.saveservice.connect_time=true``
-``jmeter.save.saveservice.samplerData=true``
-``jmeter.save.saveservice.responseHeaders=true``
-``jmeter.save.saveservice.requestHeaders=true``
-``jmeter.save.saveservice.encoding=false``
-``jmeter.save.saveservice.bytes=true``
-``jmeter.save.saveservice.url=true``
-``jmeter.save.saveservice.filename=true``
-``jmeter.save.saveservice.hostname=true``
-``jmeter.save.saveservice.thread_counts=true``
-``jmeter.save.saveservice.sample_count=true``
-``jmeter.save.saveservice.idle_time=true``
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.data_type=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.label=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.response_code=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````# response_data is not currently supported for CSV output``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.response_data=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````# Save ResponseData for failed samples``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.response_data.on_error=false``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.response_message=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.successful=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.thread_name=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.time=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.subresults=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.assertions=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.latency=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.connect_time=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.samplerData=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.responseHeaders=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.requestHeaders=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.encoding=false``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.bytes=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.url=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.filename=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.hostname=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.thread_counts=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.sample_count=true``````````_________****
+# ### ## ### ## # ## ### ### ****_________``````````jmeter.save.saveservice.idle_time=true``````````_________****
 
 其次还要注意将第528行修改数据测试结果文件保存格式为xml，因为默认是csv的:
 jmeter.save.saveservice.output_format=xml
