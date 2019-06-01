@@ -4,11 +4,11 @@ preset:
 maven 安装：
 1.配置IDE构建的Maven存放目录(解压目录)
 配置环境变量mvn -version验证环境安装
-        Apache Maven 3.6.1 (d66c9c0b3152b2e69ee9bac180bb8fcc8e6af555; 2019-04-05T03:00:29+08:00)
-        Maven home: C:\maven\apache-maven-3.6.1\bin\..
-        Java version: 1.8.0_65, vendor: Oracle Corporation, runtime: C:\Program Files (x86)\Java\jdk1.8.0_65\jre
-        Default locale: zh_CN, platform encoding: GBK
-        OS name: "windows 7", version: "6.1", arch: "x86", family: "windows"
+###         Apache Maven 3.6.1 (d66c9c0b3152b2e69ee9bac180bb8fcc8e6af555; 2019-04-05T03:00:29+08:00)
+###         Maven home: C:\maven\apache-maven-3.6.1\bin\..
+###         Java version: 1.8.0_65, vendor: Oracle Corporation, runtime: C:\Program Files (x86)\Java\jdk1.8.0_65\jre
+###         Default locale: zh_CN, platform encoding: GBK
+###         OS name: "windows 7", version: "6.1", arch: "x86", family: "windows"
 
 2.配置IDE的User setting file路径，修改setting配置文件
 　　 配置本地仓库
@@ -16,24 +16,24 @@ maven 安装：
 解压进入conf/setting.xml
 找到proxy标签
 配置公司内网代理:
-<settings> 
-   ...
-   <proxies>
-      <proxy>
-         <id>my-proxy</id>
-         <active>true</active>
-         <protocol>http</protocol>
-         <host>company-proxy-IP</host>
-         <port>company-proxy-port</port>
-         <!--
-         <username></username>
-         <password></password>
-         <nonProxyHosts></nonProxyHosts>
-         -->
-      </proxy>
-   </proxies>
- ...  
-</settings>
+`<settings> `
+   `...`
+   `<proxies>`
+      `<proxy>`
+         `<id>my-proxy</id>`
+         `<active>true</active>`
+         `<protocol>http</protocol>`
+         `<host>company-proxy-IP</host>`
+         `<port>company-proxy-port</port>`
+         `<!--`
+         `<username></username>`
+         `<password></password>`
+         `<nonProxyHosts></nonProxyHosts>`
+         `-->`
+      `</proxy>`
+   `</proxies>`
+ `...  `
+`</settings>`
 
 镜像设置修改找到 <mirrors>标签：
 <settings>
