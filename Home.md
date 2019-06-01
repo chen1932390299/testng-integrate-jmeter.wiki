@@ -34,6 +34,8 @@ maven 安装：
    `</proxies>`
  `...  `
 `</settings>`
+***
+
 
 镜像设置修改找到 <mirrors>标签：
 <settings>
